@@ -2,7 +2,7 @@
 
 > A bot that posts a 1 to 5 star rating with buttons under the message. Each member votes once and can change their vote. The message updates live, showing the average, the vote count, and the star distribution. Useful for rating projects, work, and events in your server.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/rating-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/rating_bot.zip)
+[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/rating-bot) · [⬇️ Download / تحميل](https://github.com/lnmx7/rating-bot/archive/refs/heads/main.zip)
 
 **Version:** 1.0.0  
 **Language:** JavaScript  
