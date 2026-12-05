@@ -8,6 +8,13 @@
 **Language:** JavaScript  
 `Discord` `Bot` `JavaScript` `Node.js` `discord.js` `Buttons` `Ratings` `Embeds`
 
+## 🚀 Setup
+1. Download the project and extract it, then install Node.js 18 or newer
+2. Create a bot and copy the token and Application ID, and put them in `.env` after copying `.env.example`
+3. Invite the bot with the `bot` and `applications.commands` scopes, plus permission to send messages and add reactions in the channel
+4. Install the packages with the {{Install packages command}}, then start the bot with the {{Run command}}
+5. In any channel use `/rating` with a title for the rating, and the bot will post the message with the buttons
+
 ## 🚀 طريقة التشغيل
 1. نزّل المشروع وفك الضغط عنه، ثم ثبّت Node.js 18 أو أحدث
 2. أنشئ بوتاً وانسخ التوكن و Application ID، وضعهما في `.env` بعد نسخ `.env.example`
