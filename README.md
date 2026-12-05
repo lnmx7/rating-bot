@@ -15,6 +15,13 @@
 4. Install the packages with the {{Install packages command}}, then start the bot with the {{Run command}}
 5. In any channel use `/rating` with a title for the rating, and the bot will post the message with the buttons
 
+```bash
+# Install packages command
+npm install
+# Run command
+node index.js
+```
+
 ## 🚀 طريقة التشغيل
 1. نزّل المشروع وفك الضغط عنه، ثم ثبّت Node.js 18 أو أحدث
 2. أنشئ بوتاً وانسخ التوكن و Application ID، وضعهما في `.env` بعد نسخ `.env.example`
